@@ -1,0 +1,1 @@
+var e=`/assets/search-bg-ChJ-6OeA.webp`;export{e as t};

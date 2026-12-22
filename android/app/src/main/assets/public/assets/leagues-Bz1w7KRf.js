@@ -1,0 +1,1 @@
+import{t as e}from"./react-BDMthAxR.js";var t={switch:`unknown`,status:`idle`,leagues:[],error:null,open:null,names:{},countries:{},me:null},n=e(()=>t);export{n,t};

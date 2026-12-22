@@ -1,0 +1,1 @@
+function e(e,t){let n=e(t===`NEWER_REFUSAL`?`errors.newerRefusal`:`errors.unknown`);return e(`errors.code.${t}`,{defaultValue:n})}export{e as t};

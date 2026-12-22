@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">WIN</string>
+    <string name="title_activity_main">WIN</string>
+    <string name="package_name">com.wiin555.win</string>
+    <string name="custom_url_scheme">com.wiin555.win</string>
+</resources>

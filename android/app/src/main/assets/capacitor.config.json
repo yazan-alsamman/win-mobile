@@ -1,0 +1,30 @@
+{
+	"appId": "com.wiin555.win",
+	"appName": "WIN",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https",
+		"hostname": "play.wiin555.com"
+	},
+	"android": {
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	},
+	"plugins": {
+		"NativePurchases": {
+			"autoFinishTransactions": false
+		},
+		"CapacitorUpdater": {
+			"autoUpdate": false,
+			"updateUrl": "",
+			"statsUrl": "",
+			"channelUrl": "",
+			"appReadyTimeout": 30000,
+			"responseTimeout": 20,
+			"resetWhenUpdate": true,
+			"autoDeleteFailed": true,
+			"autoDeletePrevious": true
+		}
+	}
+}

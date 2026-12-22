@@ -1,0 +1,53 @@
+// swift-tools-version: 5.9
+import PackageDescription
+
+// `cap sync` rewrites the capgo-updater-features blocks below via
+// scripts/configure-dependencies.mjs. By default, optional internal/dev-only
+// features (shake menu, preview sessions, runtime URL/appId overrides) are
+// excluded from compilation so production App Store binaries do not ship
+// unused dynamic or hidden-gesture code.
+let package = Package(
+    name: "CapgoCapacitorUpdater",
+    platforms: [.iOS(.v16)],
+    products: [
+        .library(
+            name: "CapgoCapacitorUpdater",
+            targets: ["CapacitorUpdaterPlugin"])
+    ],
+    dependencies: [
+        .package(name: "capacitor-ios", path: "../capacitor-ios")
+    ],
+    targets: [
+        .target(
+            name: "CapacitorUpdaterPlugin",
+            dependencies: [
+                .product(name: "Capacitor", package: "capacitor-ios")
+            ],
+            path: "ios/Sources/CapacitorUpdaterPlugin",
+            // capgo-updater-features:begin
+            // capgo-updater-features: shakeMenu=false, preview=false, allowModifyUrl=false, allowModifyAppId=false
+            exclude: [
+                "Info.plist",
+                "PreviewSession.swift",
+                "ShakeMenu.swift",
+            ],
+            resources: [
+                .copy("PrivacyInfo.xcprivacy"),
+            ],
+            swiftSettings: []
+            // capgo-updater-features:end
+        ),
+        .testTarget(
+            name: "CapacitorUpdaterPluginTests",
+            dependencies: [
+                "CapacitorUpdaterPlugin"
+            ],
+            path: "ios/Tests/CapacitorUpdaterPluginTests",
+            // capgo-updater-test-features:begin
+            // capgo-updater-test-features: shakeMenu=false, preview=false, allowModifyUrl=false, allowModifyAppId=false
+            swiftSettings: []
+            // capgo-updater-test-features:end
+        )
+    ],
+    swiftLanguageVersions: [.v5]
+)

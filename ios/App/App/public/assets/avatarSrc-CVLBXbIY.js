@@ -1,0 +1,1 @@
+import{n as e}from"./server-Bqp0PG5o.js";var t=/^\/v2\/win\/avatar\?id=[1-9][0-9]{0,18}$/;function n(n,r=e()){return n!==void 0&&t.test(n)?r+n:void 0}export{n as t};

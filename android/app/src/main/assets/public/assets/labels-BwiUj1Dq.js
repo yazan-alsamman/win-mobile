@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper-BLdHbfdN.js";async function t(){let[t,n]=await Promise.all([e(()=>import(`./kit-social.ar-mW0pxVp7.js`),[]),e(()=>import(`./kit-social.en-DApNicYk.js`),[])]);return{ar:t.default,en:n.default}}async function n(e){let n=await t();for(let[t,r]of Object.entries(n))e.addResourceBundle(t,`translation`,r,!0,!1)}export{n as t};

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/native-push-strings.mjs from packages/i18n push.*.json. Do not edit. -->
+<resources>
+    <string name="push_ar_friendRequest_title" formatted="true">طلب صداقة</string>
+    <string name="push_ar_friendRequest_body" formatted="true">%1$s بدو يصير من ربعك</string>
+    <string name="push_ar_friendRequest_body_anon" formatted="true">لاعب بدو يصير من ربعك</string>
+    <string name="push_ar_friendAccepted_title" formatted="true">صديق جديد</string>
+    <string name="push_ar_friendAccepted_body" formatted="true">%1$s قبل طلب صداقتك</string>
+    <string name="push_ar_friendAccepted_body_anon" formatted="true">لاعب قبل طلب صداقتك</string>
+    <string name="push_ar_dm_title" formatted="true">رسالة جديدة</string>
+    <string name="push_ar_dm_body" formatted="true">%1$s بعتلك رسالة</string>
+    <string name="push_ar_dm_body_anon" formatted="true">لاعب بعتلك رسالة</string>
+    <string name="push_ar_invite_title" formatted="true">عزيمة على طاولة</string>
+    <string name="push_ar_invite_body" formatted="true">%1$s عازمك على طاولة</string>
+    <string name="push_ar_invite_body_anon" formatted="true">لاعب عازمك على طاولة</string>
+    <string name="push_ar_topupApproved_title" formatted="true">انقبل الشحن</string>
+    <string name="push_ar_topupApproved_body" formatted="true">التوكنز صارت برصيدك.</string>
+    <string name="push_ar_topupApproved_body_anon" formatted="true">التوكنز صارت برصيدك.</string>
+    <string name="push_ar_topupRejected_title" formatted="true">الشحن بدو انتباهك</string>
+    <string name="push_ar_topupRejected_body" formatted="true">افتح محفظتك لتشوف شو لازم تعمل.</string>
+    <string name="push_ar_topupRejected_body_anon" formatted="true">افتح محفظتك لتشوف شو لازم تعمل.</string>
+    <string name="push_en_friendRequest_title" formatted="true">Friend request</string>
+    <string name="push_en_friendRequest_body" formatted="true">%1$s wants to be your friend</string>
+    <string name="push_en_friendRequest_body_anon" formatted="true">A player wants to be your friend</string>
+    <string name="push_en_friendAccepted_title" formatted="true">New friend</string>
+    <string name="push_en_friendAccepted_body" formatted="true">%1$s accepted your friend request</string>
+    <string name="push_en_friendAccepted_body_anon" formatted="true">A player accepted your friend request</string>
+    <string name="push_en_dm_title" formatted="true">New message</string>
+    <string name="push_en_dm_body" formatted="true">%1$s sent you a message</string>
+    <string name="push_en_dm_body_anon" formatted="true">A player sent you a message</string>
+    <string name="push_en_invite_title" formatted="true">Table invite</string>
+    <string name="push_en_invite_body" formatted="true">%1$s invites you to a table</string>
+    <string name="push_en_invite_body_anon" formatted="true">A player invites you to a table</string>
+    <string name="push_en_topupApproved_title" formatted="true">Top-up approved</string>
+    <string name="push_en_topupApproved_body" formatted="true">The tokens are in your balance.</string>
+    <string name="push_en_topupApproved_body_anon" formatted="true">The tokens are in your balance.</string>
+    <string name="push_en_topupRejected_title" formatted="true">Top-up needs attention</string>
+    <string name="push_en_topupRejected_body" formatted="true">Open your wallet to see what to do next.</string>
+    <string name="push_en_topupRejected_body_anon" formatted="true">Open your wallet to see what to do next.</string>
+</resources>

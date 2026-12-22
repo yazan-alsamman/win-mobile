@@ -1,0 +1,1 @@
+var e=Object.assign({"./src/compete/chest.svg":`/assets/chest-Dln8CRia.svg`,"./src/compete/cup.svg":`/assets/cup-D1NPU1jA.svg`});function t(t){if(t===`cup`||t===`chest`)return e[`./src/compete/${t}.svg`]}export{t as competeArt};

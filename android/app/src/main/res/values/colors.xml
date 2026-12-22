@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The page's colours (@win/tokens): no white flash between the splash and the first paint. -->
+    <color name="colorPrimary">#050F0D</color>
+    <color name="colorPrimaryDark">#050F0D</color>
+    <color name="colorAccent">#0F4A30</color>
+    <color name="win_background">#050F0D</color>
+</resources>

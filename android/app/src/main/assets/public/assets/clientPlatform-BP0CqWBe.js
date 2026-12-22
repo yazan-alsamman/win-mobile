@@ -1,0 +1,1 @@
+import{t as e}from"./nativeApp-CtR-Efmt.js";function t(){if(e())return`pwa`;try{if(globalThis.matchMedia?.(`(display-mode: standalone)`).matches)return`pwa`}catch{}return globalThis.navigator?.standalone===!0?`pwa`:`web`}export{t};

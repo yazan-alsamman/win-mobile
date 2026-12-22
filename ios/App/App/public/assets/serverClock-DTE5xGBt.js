@@ -1,0 +1,1 @@
+var e=0;function t(t,n=Date.now()){let r=Number(t);!Number.isFinite(r)||r<=0||(e=r-n)}function n(){return Date.now()+e}export{n,t};

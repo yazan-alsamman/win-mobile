@@ -1,0 +1,1 @@
+import{t as e}from"./sessionManager-DUhEUn0_.js";import{n as t,r as n,t as r}from"./lobby_pb-CSy383Ju.js";var i={ios:n.IOS,android:n.ANDROID};async function a(n){let a=await e().call(`app_handoff`,r,{os:i[n.os],inApp:n.inApp??!1,inviteCode:n.inviteCode??``,forget:n.forget??!1},t);return{openApp:a.openApp,inviteCode:a.inviteCode}}export{a as appHandoff};

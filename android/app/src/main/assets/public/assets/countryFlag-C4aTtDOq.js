@@ -1,0 +1,1 @@
+function e(e){return!e||!/^[A-Z]{2}$/.test(e)?``:String.fromCodePoint(...[...e].map(e=>127397+e.charCodeAt(0)))}export{e as t};

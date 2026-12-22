@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-hePW80VL.js";import{t}from"./react-Cvdyeg_0.js";import{t as n}from"./jsx-runtime-D2B5siYR.js";var r=e(t(),1),i=n();function a({src:e,fallback:t=null,alt:n=``,...a}){let[o,s]=(0,r.useState)(null);return o===e?(0,i.jsx)(i.Fragment,{children:t}):(0,i.jsx)(`img`,{src:e,alt:n,decoding:`async`,...a,onError:()=>s(e)})}export{a as t};

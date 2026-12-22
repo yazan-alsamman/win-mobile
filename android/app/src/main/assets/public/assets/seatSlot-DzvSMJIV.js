@@ -1,0 +1,1 @@
+var e=[`bottom`,`end`,`top`,`start`],t=[`bottom`,`top`],n=[`bottom`,`end`,`start`];function r(r,i,a){if((a===4||a===3||a===2)&&[r,i].every(e=>Number.isInteger(e)&&e>=0&&e<a))return(a===4?e:a===3?n:t)[(r-i+a)%a]}export{r as t};

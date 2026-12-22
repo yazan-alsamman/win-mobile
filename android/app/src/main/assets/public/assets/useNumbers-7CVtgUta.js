@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-hePW80VL.js";import{t}from"./react-Cvdyeg_0.js";import{n}from"./jsx-runtime-D2B5siYR.js";import{a as r,r as i}from"./src-BYEx4n-S.js";var a=e(t(),1);function o(e){return r.includes(e)}function s(){let{i18n:e}=n(),t=o(e.language)?e.language:`ar`;return(0,a.useMemo)(()=>({num:e=>i(e,t)}),[t])}export{s as t};

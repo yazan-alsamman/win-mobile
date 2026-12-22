@@ -1,0 +1,1 @@
+import{t as e}from"./react-BDMthAxR.js";var t={open:null,status:`idle`,card:null,error:null},n=e(()=>t);function r(e){e!==``&&n.setState({open:e,status:`loading`,card:null,error:null})}function i(){n.setState(t)}function a(e){return(e?.playerId??0)>0}export{n as i,i as n,r,a as t};

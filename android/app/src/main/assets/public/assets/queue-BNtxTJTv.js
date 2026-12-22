@@ -1,0 +1,1 @@
+import{t as e}from"./react-BDMthAxR.js";var t={phase:`idle`,request:null,via:null,since:null,fee:null,error:null,mine:null},n=e(()=>t);function r(e){return e===`joining`||e===`waiting`||e===`cancelling`||e===`seating`}export{r as n,n as r,t};

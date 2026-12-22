@@ -1,0 +1,1 @@
+import{p as e}from"./index-D_OAS-5X.js";var t=2600;async function n(t){return e(String(t))}function r(e,t){return e>0?Math.round(t/e*100):0}export{t as n,n as r,r as t};

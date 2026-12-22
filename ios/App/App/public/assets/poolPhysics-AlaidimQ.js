@@ -1,0 +1,1 @@
+import{t as e}from"./react-BDMthAxR.js";var t={differs:!1},n=e(()=>t);export{n as t};

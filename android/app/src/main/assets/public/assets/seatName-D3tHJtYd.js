@@ -1,0 +1,1 @@
+function e(e,t,n){if(e.isBot&&!e.userId){let r=`bots.${e.botNameId}`;return/^bot_[0-9]{1,2}$/.test(e.botNameId)&&n.exists(r)?t(r):t(`table.bot`)}return e.displayName}export{e as t};
